@@ -27,8 +27,8 @@ Seit Version 1.3.4 verfügt das Plugin über eine wertvolle Möglichkeit, auf de
 
 ###Hilfreiche Links für gehackte Websites:###
 
-    * [Über Malware und gehackte Websites](http://support.google.com/webmasters/bin/answer.py?hl=de&answer=163633&topic=2365140&ctx=topic)
-    * [Webmasters help for hacked sites](http://www.google.com/webmasters/hacked/)
+* [Über Malware und gehackte Websites](http://support.google.com/webmasters/bin/answer.py?hl=de&answer=163633&topic=2365140&ctx=topic)
+* [Webmasters help for hacked sites](http://www.google.com/webmasters/hacked/)
 
 ###Technische Details###
 Das AntiVirus-Plugin durchsucht aktive Templates nach Blöcken, die auf einen via Code-Injektion initialisierten Virus hindeuten können. In der Regel sind es Befehle für die Kodierung, Auswertung und Ausführung von Zeichenketten als PHP-Code. Auch Werte aus den Optionsfeldern der Datenbank werden herangezogen und analysiert.
