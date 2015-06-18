@@ -11,16 +11,17 @@ Nun gut, die Tragödie ist geschildert und verstanden: Der Schaden wäre enorm, 
 
 Nach dem Aktivieren des AntiVirus für WordPress lässt sich die Funktionalität des Plugins in Anspruch nehmen. Die unter Einstellungen verfügbare Checkbox schaltet automatische Kontrollabläufe scharf: Einmal täglich werden Templates des verwendeten WordPress-Theme auf bösartige Abschnitte gescannt, bei Verdacht bekommt der Administrator des Blogs eine Benachrichtigung per E-Mail zugeschickt. Alternativ kann eine beliebige E-Mail-Adresse hinterlassen werden.
 
-Automatischer Check im AntiVirus für WordPress
-Automatischer Check im AntiVirus für WordPress
+![Automatischer Check im AntiVirus für WordPress](https://github.com/pluginkollektiv/assets/blob/master/antivirus/images/antivirus-automatischer-check.png)
+_Automatischer Check im AntiVirus für WordPress_
 
 ###Manuelle Prüfung###
 Die händisch angestoßene Untersuchung liest alle Theme-Dateien sofort ein und wertet den Inhalt gleichzeitig aus. Das Ergebnis ist eine Liste an Dateien, die dem Check unterzogen worden sind. Bei der Ausgabe spielen Farben eine bedeutende, jedoch selbsterklärende Rolle: Grün steht für “Datei ohne Befund”, Rot signalisiert eine Warnung, wobei die Verdachtsstelle inmitten der Zeile gelb hervorgehoben wird.
 
 Ist man sich sicher, dass eine Zeile definitiv keine Gefahr darstellt, kann sie per Klick auf “Kein Virus” stumm geschaltet werden. Bei nächster (automatischer oder manueller) Prüfung wird diese Stelle im Code übersprungen.
 
-Manuelle Prüfung der WordPress-Templates
-Manuelle Prüfung der WordPress-Templates
+![Manuelle Prüfung der WordPress-Templates](https://github.com/pluginkollektiv/assets/blob/master/antivirus/images/antivirus-manueller-check.png)
+_Manuelle Prüfung der WordPress-Templates_
+
 
 ###Google Safe Browsing###
 Seit Version 1.3.4 verfügt das Plugin über eine wertvolle Möglichkeit, auf den Datenbestand von [Google Safe Browsing](http://en.wikipedia.org/wiki/Google_Safe_Browsing) zurückgreifen zu können. Sobald Google der Meinung ist, die Website wurde von einem Infekt befallen und stellt eine Gefahr dar, bekommt das AntiVirus-Plugin es mit und benachrichtigt den Blog-Administrator per E-Mail. Die E-Mail beinhaltet einen Link zur Google Safe Browsing Diagnoseseite mit weiterführenden Informationen.
