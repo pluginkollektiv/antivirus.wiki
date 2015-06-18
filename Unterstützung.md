@@ -1,0 +1,1 @@
+Hilfeleistung via PayPal, Flattr, Amazon ist jederzeit willkommen. Danke.
