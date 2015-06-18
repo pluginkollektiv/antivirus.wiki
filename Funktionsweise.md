@@ -28,7 +28,7 @@ Seit Version 1.3.4 verfügt das Plugin über eine wertvolle Möglichkeit, auf de
 
 ###Hilfreiche Links für gehackte Websites:###
 
-* [FAQ - My site was hacked (en)](http://codex.wordpress.org/FAQ_My_site_was_hacked)
+* [FAQ - My site was hacked](http://codex.wordpress.org/FAQ_My_site_was_hacked)
 * [Über Malware und gehackte Websites](http://support.google.com/webmasters/bin/answer.py?hl=de&answer=163633&topic=2365140&ctx=topic)
 * [Webmasters help for hacked sites](http://www.google.com/webmasters/hacked/)
 
