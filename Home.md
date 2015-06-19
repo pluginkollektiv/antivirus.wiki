@@ -9,4 +9,4 @@ WordPress ist nichts anderes als ein Stück Software, sehr verbreiteter Software
 * [[Download|Download]]
 * [[Versionsverlauf|Versionsverlauf]]
 
-Dieses Wiki hat die Aufgabe, Plugin-Nutzer bei der Installation, Einrichtung und Erweiterung des Plugins zu unterstützen.
+Dieses Wiki hat die Aufgabe, Plugin-Nutzer_Innen bei der Installation, Einrichtung und Erweiterung des Plugins zu unterstützen.
