@@ -1,14 +1,14 @@
 Language: [[en|Home]], [[de|de Home]]
 
-Sicherheit in WordPress: Das erste **AntiVirus**-Plugin für WordPress
+Security in WordPress: The first **AntiVirus** plugin for WordPress
 
-Weltweit erstes AntiVirus-Plugin für WordPress schützt nachhaltig und effizient vor eingeschleuster Malware im Blog. Mit täglichem Check. 
+World's first anti-virus plugin for WordPress protects persistent and efficient against malware on the blog. With daily check.
 
-WordPress ist nichts anderes als ein Stück Software, sehr verbreiteter Software. Bedauerlicherweise ist “Software” auch dafür bekannt, Lücken und Löcher aufzuweisen oder mit Viren und Würmern infiziert zu werden. Das Thema ist unangenehm und kann fatale Folgen haben. Nachhinein ist man immer schlauer, sagt man sich. AntiVirus für WordPress überwacht den Blog im Live-Betrieb.
+WordPress is nothing but a piece of software - very common software. Unfortunately, "software" is also known to have gaps and holes or to be infected with viruses and worms. The topic is unpleasant and can have fatal consequences. Afterwards you are always smarter. AntiVirus for WordPress monitors the blog in a live mode.
 
 ***
 
-# Sprungmarken
+# Jumping marks
 * [[Features|en Features]]
 * [[Functionality|en Functionality]]
 * [[Download|en Download]]
