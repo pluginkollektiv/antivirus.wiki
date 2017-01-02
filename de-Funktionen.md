@@ -1,3 +1,5 @@
+Language: [[en|en Features]], [[de|de Funktionen]]
+
 Warum ausgerechnet **AntiVirus** für WordPress? Einige Gründe sprechen dafür:
 
 * … berücksichtigt Warnungen von Google Safe Browsing
