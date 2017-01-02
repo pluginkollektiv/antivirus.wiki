@@ -1,3 +1,5 @@
+Language: [[en|en Changelog]], [[de|de Versionsverlauf]]
+
 **Version 1.3.8 vom 24.07.2014**
 * Erkennung der MailPoet-Sicherheitslücke
 
