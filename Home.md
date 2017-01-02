@@ -1,4 +1,4 @@
-Language: [[en|Home]], [[de|de Home]]
+`Language: [[en|Home]], [[de|de Home]]`
 
 Security in WordPress: The first **AntiVirus** plugin for WordPress
 
