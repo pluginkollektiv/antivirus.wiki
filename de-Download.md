@@ -13,3 +13,11 @@
 + Keine Codefragmente werden gelöscht oder in die virtuelle Quarantäne befördert. Die verdächtige Codezeile wird nach dem Prüfvorgang eingeblendet und die Stelle optisch hervorgehoben.
 + Das AntiVirus-Plugin scannt ausschließlich Dateien des Child-Themes.
 + Es wird keine Garantie auf Vollständigkeit, Aktualisierung und Prüfungsgründlichkeit übernommen.
+
+***
+
+# Sprungmarken
+* [[Funktionen|de Funktionen]]
+* [[Funktionsweise|de Funktionsweise]]
+* [[Download|de Download]]
+* [[Versionsverlauf|de Versionsverlauf]]
