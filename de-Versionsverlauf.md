@@ -81,3 +81,11 @@
 
 **Version 0.1 vom 25.02.2009**
 * AntiVirus für WordPress geht online
+
+***
+
+# Sprungmarken
+* [[Funktionen|de Funktionen]]
+* [[Funktionsweise|de Funktionsweise]]
+* [[Download|de Download]]
+* [[Versionsverlauf|de Versionsverlauf]]
