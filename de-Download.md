@@ -1,3 +1,5 @@
+Language: [[en|en Download]], [[de|de Download]]
+
 [› AntiVirus für WordPress ↓](https://wordpress.org/plugins/antivirus/)
 
 ###Mindestanforderungen###
