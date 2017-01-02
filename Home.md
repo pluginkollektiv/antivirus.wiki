@@ -1,4 +1,4 @@
-Language: [en](https://github.com/pluginkollektiv/antivirus/wiki), [de](https://github.com/pluginkollektiv/antivirus/wiki/de-Home)
+Language: [[en|Home]], [[de|de Home]]
 
 Sicherheit in WordPress: Das erste **AntiVirus**-Plugin für WordPress
 
@@ -9,7 +9,7 @@ WordPress ist nichts anderes als ein Stück Software, sehr verbreiteter Software
 ***
 
 # Sprungmarken
-* [[Features|Features]]
-* [[Funktionsweise|Funktionsweise]]
-* [[Download|Download]]
-* [[Versionsverlauf|Versionsverlauf]]
+* [[Features|en Features]]
+* [[Functionality|en Functionality]]
+* [[Download|en Download]]
+* [[Changelog|en Changelog]]
