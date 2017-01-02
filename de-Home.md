@@ -1,4 +1,4 @@
-Language: [en](https://github.com/pluginkollektiv/antivirus/wiki), [de](https://github.com/pluginkollektiv/antivirus/wiki/de-Home)
+Language: [[en|Home]], [de](https://github.com/pluginkollektiv/antivirus/wiki/de-Home)
 
 Sicherheit in WordPress: Das erste **AntiVirus**-Plugin für WordPress
 
