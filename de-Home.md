@@ -9,7 +9,7 @@ WordPress ist nichts anderes als ein Stück Software, sehr verbreiteter Software
 ***
 
 # Sprungmarken
-* [[Features|Features]]
-* [[Funktionsweise|Funktionsweise]]
+* [[Funktionen|de Funktionen]]
+* [[Funktionsweise|de Funktionsweise]]
 * [[Download|de Download]]
-* [[Versionsverlauf|Versionsverlauf]]
+* [[Versionsverlauf|de Versionsverlauf]]
