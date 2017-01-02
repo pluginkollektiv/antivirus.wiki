@@ -34,3 +34,11 @@ Seit Version 1.3.4 verfügt das Plugin über eine wertvolle Möglichkeit, auf de
 
 ###Technische Details###
 Das AntiVirus-Plugin durchsucht aktive Templates nach Blöcken, die auf einen via Code-Injektion initialisierten Virus hindeuten können. In der Regel sind es Befehle für die Kodierung, Auswertung und Ausführung von Zeichenketten als PHP-Code. Auch Werte aus den Optionsfeldern der Datenbank werden herangezogen und analysiert.
+
+***
+
+# Sprungmarken
+* [[Funktionen|de Funktionen]]
+* [[Funktionsweise|de Funktionsweise]]
+* [[Download|de Download]]
+* [[Versionsverlauf|de Versionsverlauf]]
