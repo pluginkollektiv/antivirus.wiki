@@ -2,7 +2,7 @@ Language: [[en|en Features]], [[de|de Funktionen]]
 
 Warum ausgerechnet **AntiVirus** für WordPress? Einige Gründe sprechen dafür:
 
-* … berücksichtigt Warnungen von Google Safe Browsing
+* … berücksichtigt Warnungen von Google Safe Browsing.
 * … erhöht die Sicherheit des Blogs und warnt vor eingeschleusten Schädlingen.
 * … kostet kein Geld.
 * … beeinträchtig die Ausführungszeiten des Blog nicht im Geringsten.
