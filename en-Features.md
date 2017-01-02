@@ -9,7 +9,7 @@ Why **AntiVirus** for WordPress? There are a few reasons for this:
 * … Informs if you want about the infected virus by e-mail.
 * … can be executed manually by clicking or automated.
 * … Doesn't send any data or information into the internet.
-* … lets set you code passages output to a Whitelist.
+* … let set you code passages output to a Whitelist.
 
 ***
 
