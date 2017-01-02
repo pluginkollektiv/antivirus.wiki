@@ -8,3 +8,11 @@ Warum ausgerechnet **AntiVirus** für WordPress? Einige Gründe sprechen dafür:
 * … kann händisch per Klick oder automatisiert ausgeführt werden.
 * … sendet keinerlei Daten oder Informationen ins Netz.
 * … lässt ausgegebene Codepassagen auf eine Whitelist setzen.
+
+***
+
+# Sprungmarken
+* [[Funktionen|de Funktionen]]
+* [[Funktionsweise|de Funktionsweise]]
+* [[Download|de Download]]
+* [[Versionsverlauf|de Versionsverlauf]]
