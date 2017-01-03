@@ -2,12 +2,12 @@ Language: [[en|en Download]], [[de|de Download]]
 
 [› AntiVirus for WordPress ↓](https://wordpress.org/plugins/antivirus/)
 
-***Minimum requirements***
+###Minimum requirements###
 
 * WordPress 3.8
 * PHP 5.2
 
-***Hint***
+###Hint###
 
 * Because numerous Theme developers hide their copyright notices in the encoded text block, it can possibly be that such hide-outs are declared by the AntiVirus for WordPress plugin as an infection. This is not an error in the functionality of the plugin.
 * In general: The tool has the unique task of analyzing files and pointing to suspicious code lines. The report therefore does not necessarily have to be part of an existing worm or virus (see also the previous point). The probability varies depending on the complexity and scope of the theme used.
