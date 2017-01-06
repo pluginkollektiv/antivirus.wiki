@@ -17,9 +17,9 @@ Nach dem Aktivieren des AntiVirus für WordPress lässt sich die Funktionalität
 _Automatic check in AntiVirus for WordPress_
 
 ###Manual check###
-Die händisch angestoßene Untersuchung liest alle Theme-Dateien sofort ein und wertet den Inhalt gleichzeitig aus. Das Ergebnis ist eine Liste an Dateien, die dem Check unterzogen worden sind. Bei der Ausgabe spielen Farben eine bedeutende, jedoch selbsterklärende Rolle: Grün steht für “Datei ohne Befund”, Rot signalisiert eine Warnung, wobei die Verdachtsstelle inmitten der Zeile gelb hervorgehoben wird.
+The manually initiated scan reads all the theme files immediately and evaluates the contents at the same time. The result is a list of files that have been checked. In the output, colors play a significant but self-explanatory role: green means "file without indication", red signals a warning - the suspect is highlighted yellow in the middle of the line.
 
-Ist man sich sicher, dass eine Zeile definitiv keine Gefahr darstellt, kann sie per Klick auf “Kein Virus” stumm geschaltet werden. Bei nächster (automatischer oder manueller) Prüfung wird diese Stelle im Code übersprungen.
+If you are sure that a line is definitely not a threat, it can be muted by clicking on "There is no virus". When the next (automatic or manual) check is executed, this location in the code will be skipped.
 
 ![Manual check of WordPress templates](https://github.com/pluginkollektiv/assets/blob/master/antivirus/images/antivirus-manueller-check.png)
 _Manual check of WordPress templates_
