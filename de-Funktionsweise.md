@@ -6,7 +6,7 @@ Durch ausgetrickste Techniken wird jede nur erdenkliche Möglichkeit genutzt, de
 
 Kaum ein Blogbetreiber inspiziert den Quelltext seiner Seiten in regelmäßigen Zeitabschnitten, um eventuell automatisch eingefügte, aber nicht selten ausgeblendete Links zu Erotik- und Casino-Seiten zu lokalisieren. Auch die Templates auf dem FTP-Server werden kaum bis nie einer optischen Kontrolle unterzogen – ist eine Datei vom Virus befallen, würde die Modifizierung durch Dritte erst eine Zeit später auffallen, wenn überhaupt.
 
-Zusammengefasst: Eingeschleuste Schädlinge verstecken sich und ihre Arbeit. Dadurch agieren sie über eine längere Zeitspanne unentdeckt und ungestört, richten gewaltigen Schaden an.
+Zusammengefasst: Eingeschleuste Schädlinge verstecken sich und ihre Arbeit. Dadurch agieren sie über eine längere Zeitspanne unentdeckt und ungestört. Dadurch richten sie gewaltigen Schaden an.
 
 ###Frühwarnsystem für WordPress###
 Nun gut, die Tragödie ist geschildert und verstanden: Der Schaden wäre enorm, wenn nicht sofort nach dem Eingriff bzw. Angriff reagiert wird. Doch wie aktiv werden, wenn man als Blogbetreiber von der getätigten Infektion nichts mitkriegt – schließlich kündigt sich die Aktion nicht an? Genau bei diesem Problem leistet das erste AntiViren-Plugin für WordPress eine grandiose und unerlässliche Hilfe: [AntiVirus für WordPress](http://wpantivirus.de/) prüft relevante Template-Dateien auf möglicherweise injizierten Code. Wahlweise manuell oder automatisch im Hintergrund.
