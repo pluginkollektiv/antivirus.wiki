@@ -1,0 +1,15 @@
+# [[Home|Home]]
+
+# [[Deutsch (German)|de Home]]
+
+* [[Funktionen|de Funktionen]]
+* [[Funktionsweise|de Funktionsweise]]
+* [[Download|de Download]]
+* [[Versionsverlauf|de Versionsverlauf]]
+
+# [[English (Englisch)|Home]]
+
+* [[Features|en Features]]
+* [[Functionality|en Functionality]]
+* [[Download|en Download]]
+* [[Changelog|en Changelog]]
