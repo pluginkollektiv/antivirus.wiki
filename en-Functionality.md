@@ -4,7 +4,7 @@ Injections, exploits, viruses, malware, hacks - a common denominator: Sneaky inf
 
 By using sophisticated techniques, every imaginable possibility is used to make the implanted code, the executed activity and the results unrecognizable - the trickbox of the attackers are groundless and manifold. As a blogger, it is extraordinarily difficult: If you are unintentionally a victim of an attack, you do not always recognize the serious infection and the nasty exploitation of the blog promptly.
 
-Kaum ein Blogbetreiber inspiziert den Quelltext seiner Seiten in regelmäßigen Zeitabschnitten, um eventuell automatisch eingefügte, aber nicht selten ausgeblendete Links zu Erotik- und Casino-Seiten zu lokalisieren. Auch die Templates auf dem FTP-Server werden kaum bis nie einer optischen Kontrolle unterzogen – ist eine Datei vom Virus befallen, würde die Modifizierung durch Dritte erst eine Zeit später auffallen, wenn überhaupt.
+Barely a blog operator inspects the source code of pages at regular intervals, in order to localize possibly automatically inserted and not infrequently hinded links to erotic and casino pages. Even the templates on the FTP server are rarely or ever been subjected to an optical monitoring - if a file is infected by the virus, the modification by third parties would only be noticed a while later, if at all.
 
 In summary: injected pest hide themselves and their work. As a result, they act undetected and undisturbed over a longer period of time. Thereby causing enormous damage.
 
