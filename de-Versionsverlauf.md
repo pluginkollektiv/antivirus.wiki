@@ -1,5 +1,12 @@
 Language: [[en|en Changelog]], [[de|de Versionsverlauf]]
 
+**Version 1.3.9 vom 12.07.2016**
+* Eine POT-Datei erstellt
+* formale deutsche Übersetzung (Sie) hinzugefügt
+* README.md aktualisiert, übersetzt und formatiert
+* Abgelaufene Link-Adressen in dem Plug-in und in den Sprachdateien aktualisiert
+* [Plugin Author](https://gist.github.com/glueckpress/f058c0ab973d45a72720) aktualisiert
+
 **Version 1.3.8 vom 24.07.2014**
 * Erkennung der MailPoet-Sicherheitslücke
 
