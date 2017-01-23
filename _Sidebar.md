@@ -5,6 +5,7 @@
 * [[Funktionen|de Funktionen]]
 * [[Funktionsweise|de Funktionsweise]]
 * [[Download|de Download]]
+* [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
 
 # [[English (Englisch)|Home]]
