@@ -17,4 +17,5 @@ Warum ausgerechnet **AntiVirus** für WordPress? Einige Gründe sprechen dafür:
 * [[Funktionen|de Funktionen]]
 * [[Funktionsweise|de Funktionsweise]]
 * [[Download|de Download]]
+* [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
