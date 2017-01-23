@@ -12,4 +12,5 @@ WordPress is nothing but a piece of software - very common software. Unfortunate
 * [[Features|en Features]]
 * [[Functionality|en Functionality]]
 * [[Download|en Download]]
+* [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
