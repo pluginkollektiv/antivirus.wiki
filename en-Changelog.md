@@ -8,4 +8,5 @@ The full english Changelog can be found [here](https://github.com/pluginkollekti
 * [[Features|en Features]]
 * [[Functionality|en Functionality]]
 * [[Download|en Download]]
+* [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
