@@ -43,4 +43,5 @@ The AntiVirus plugin searches active templates for blocks that can indicate a vi
 * [[Features|en Features]]
 * [[Functionality|en Functionality]]
 * [[Download|en Download]]
+* [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
