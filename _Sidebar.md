@@ -13,4 +13,5 @@
 * [[Features|en Features]]
 * [[Functionality|en Functionality]]
 * [[Download|en Download]]
+* [[Donate|en Donate]]
 * [[Changelog|en Changelog]]
