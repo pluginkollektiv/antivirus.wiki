@@ -12,4 +12,5 @@ WordPress ist nichts anderes als ein Stück Software, sehr verbreiteter Software
 * [[Funktionen|de Funktionen]]
 * [[Funktionsweise|de Funktionsweise]]
 * [[Download|de Download]]
+* [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
