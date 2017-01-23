@@ -43,4 +43,5 @@ Das AntiVirus-Plugin durchsucht aktive Templates nach Blöcken, die auf einen vi
 * [[Funktionen|de Funktionen]]
 * [[Funktionsweise|de Funktionsweise]]
 * [[Download|de Download]]
+* [[Unterstützung|de Unterstützung]]
 * [[Versionsverlauf|de Versionsverlauf]]
