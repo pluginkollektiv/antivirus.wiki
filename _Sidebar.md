@@ -1,5 +1,3 @@
-# [[Home|Home]]
-
 # [[Deutsch (German)|de Home]]
 
 * [[Funktionen|de Funktionen]]
